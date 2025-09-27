@@ -1,0 +1,7 @@
+Ann         70  75  84
+Chris       84  62  77  
+Joseph      40  29  55
+Michelle    93  91  95
+Xavier      87  99  93
+
+
